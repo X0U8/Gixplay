@@ -4,5 +4,6 @@ This repository contains the latest project details as well as historical versio
 
 ## Documentation Versions
 - [Current Readme](/README.md): The latest documentation.
-- [Version 2 Readme](/README_V2.md): The previous version of the documentation.
+- [Version 3 Readme](/README_V3.md): The previous version of the documentation.
+- [Version 2 Readme](/README_V2.md): The old version of the documentation.
 - [Version 1 Readme](/README_V1.md): The old version of the documentation.
